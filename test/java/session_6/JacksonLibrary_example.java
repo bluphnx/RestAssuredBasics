@@ -26,6 +26,7 @@ public class JacksonLibrary_example {
 		// so to avoid that we use gson library . hence if we want a value to be assigned to a variable
 		// then we will explicitly provide using setters method else
 		// the variable will be skipped and default value will be assigned to that variable
+		// the default value details will be provided in the api documentation or requirement document
 		
 		
 		
