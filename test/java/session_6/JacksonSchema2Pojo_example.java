@@ -9,15 +9,15 @@ public class JacksonSchema2Pojo_example {
 		// https://github.com/joelittlejohn/jsonschema2pojo
 		
 		/*
-		   <build>
-		   		<plugin>
-		   				<plugins>
-		   				  	<groupId>org.jsonschema2pojo</groupId>
-           				  	<artifactId>jsonschema2pojo-maven-plugin</artifactId>
-           				  	<version>1.2.2</version>
-		   				</plugin>
-		   		</plugins>
-		   </build>
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.jsonschema2pojo</groupId>
+				<artifactId>jsonschema2pojo-maven-plugin</artifactId>
+				<version>1.2.2</version>
+			</plugin>
+		</plugins>
+	</build>
 		 * 
 		 * */
 
