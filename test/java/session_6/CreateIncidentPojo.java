@@ -10,7 +10,9 @@ public class CreateIncidentPojo {
 	
 	// in what scenarios we should use pojo classes?
 	// for all post, put, patch methods we use pojo serialization to assign values since the json will be very large and
-	// we have to assign vales 
+	// we have to assign vales using serialization
+	
+	// 
 	
 	private String description;
 	private String short_description;

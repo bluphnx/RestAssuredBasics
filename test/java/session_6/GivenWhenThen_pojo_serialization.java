@@ -40,7 +40,8 @@ public class GivenWhenThen_pojo_serialization {
 					.statusCode(201)
 					.statusLine(Matchers.containsString("Created"))
 					;
-						
+		
+//			System.out.println(requestBody_pojo_Object.toString());			
 		
 		
 		
