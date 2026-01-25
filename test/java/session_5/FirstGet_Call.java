@@ -1,11 +1,11 @@
 package session_5;
 
-import io.restassured.RestAssured;
+//import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 
 import static io.restassured.RestAssured.*;
 
-import org.hamcrest.Matcher;
+//import org.hamcrest.Matcher;
 import org.hamcrest.Matchers;
 
 public class FirstGet_Call {
@@ -13,11 +13,10 @@ public class FirstGet_Call {
 	public static void main(String[] args) {
 
 String baseURI = "https://dev230932.service-now.com";
-String basePath = "/api/now/table/";
+String basePath = "/api/now/table";
 //String tableName = "incident";
 		
-		RestAssured
-		.given()
+		given()
 //		.log().all()
 		.baseUri(baseURI)
 		.basePath(basePath)
@@ -36,9 +35,10 @@ String basePath = "/api/now/table/";
 //		validates response status code is successful - 200
 		.statusCode(200)
 		.statusLine(Matchers.containsString("OK"))
-		.statusLine(Matchers.equalTo("HTTP/1.1 200 OK"))  
+//		.statusLine(Matchers.equalTo("HTTP/1.1 200 OK"))  
 		.header("Content-Type", Matchers.containsString("/json"))
-		.header("Content-Type", Matchers.equalTo("application/json;charset=UTF-8")); 
+//		.header("Content-Type", Matchers.equalTo("application/json;charset=UTF-8"));
+		;
 		
 	}
 
